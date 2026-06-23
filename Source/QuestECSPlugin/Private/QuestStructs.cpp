@@ -1,0 +1,4 @@
+﻿#include "QuestStructs.h"
+
+
+

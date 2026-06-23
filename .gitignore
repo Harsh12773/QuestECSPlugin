@@ -1,0 +1,11 @@
+# Unreal Engine Ignore
+Binaries/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.xcworkspace
+*.DS_Store

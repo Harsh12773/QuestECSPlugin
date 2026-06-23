@@ -1,0 +1,16 @@
+{
+    "FileVersion": 3,
+    "Version": 2,
+    "VersionName": "1.2",
+    "FriendlyName": "Quest ECS Plugin",
+    "Description": "Data-oriented quest Entity Component System (ECS) with event indexing and SoA chunked hot/cold split for high-performance iteration.",
+    "Category": "Gameplay",
+    "MarketplaceURL": "",
+    "Modules": [
+        {
+            "Name": "QuestECSPlugin",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ]
+}
