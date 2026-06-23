@@ -21,6 +21,4 @@
 3. In Blueprints or C++, call `UQuestSubsystem::StartQuest(QuestTag)`.
 4. Fire events using `UQuestSubsystem::PublishEvent(GameplayTag)` to seamlessly advance your quest objectives without performance overhead.
 
-## Scalability Notes
-- The default chunk sizes are defined as `QUEST_CHUNK_SIZE = 256` and `OBJ_CHUNK_SIZE = 512`. 
-- For games exceeding 10,000 concurrent active quests, consider extending the provided ParallelFor chunk iteration within the update loops.
+
